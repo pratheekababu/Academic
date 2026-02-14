@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Academic Tamper Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="card">
+        <h2>Create Account</h2>
+
+        <input type="text" id="regName" placeholder="Full Name">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Password">
+
+        <select id="regRole">
+            <option value="student">Student</option>
+            <option value="admin">Administrator</option>
+            <option value="faculty">Faculty</option>
+        </select>
+
+        <button onclick="registerUser()">Register</button>
+
+        <p>Already have an account? 
+            <a href="login.html">Login</a>
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

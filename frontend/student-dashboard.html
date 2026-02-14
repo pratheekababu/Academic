@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h3>Student Panel</h3>
+        <ul>
+            <li onclick="showSection('profile')">Profile</li>
+            <li onclick="showSection('records')">My Records</li>
+            <li onclick="showSection('security')">Security Status</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2>Welcome, <span id="studentName"></span></h2>
+
+        <div id="profileSection">
+            <h3>Profile Information</h3>
+            <p><strong>Student ID:</strong> STU2026001</p>
+            <p><strong>Email:</strong> <span id="studentEmail"></span></p>
+            <p><strong>Phone:</strong> +91 9876543210</p>
+            <p><strong>Department:</strong> Computer Science</p>
+            <p><strong>Semester:</strong> 6</p>
+            <p><strong>CGPA:</strong> 8.75</p>
+            <p><strong>Role:</strong> Student</p>
+        </div>
+
+        <!-- RECORDS SECTION -->
+        <div id="recordsSection" style="display:none;">
+            <h3>Academic Records</h3>
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                    <th>Last Updated</th>
+                    <th>Status</th>
+                    <th>Hash Status</th>
+                </tr>
+                <tr>
+                    <td>Mathematics</td>
+                    <td>A</td>
+                    <td>10.01.2026</td>
+                    <td style="color:green;">Verified</td>
+                    <td>SHA-256 Match</td>
+                </tr>
+                <tr>
+                    <td>Physics</td>
+                    <td>B+</td>
+                    <td>12.01.2026</td>
+                    <td style="color:green;">Verified</td>
+                    <td>SHA-256 Match</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- SECURITY STATUS SECTION -->
+        <div id="securitySection" style="display:none;">
+            <h3>Data Integrity & Security</h3>
+            <p><strong>Last Integrity Check:</strong> 14.02.2026</p>
+            <p><strong>Hash Algorithm Used:</strong> SHA-256</p>
+            <p><strong>Data Status:</strong> <span style="color:green;">No Tampering Detected</span></p>
+            <p><strong>Audit Log ID:</strong> AUD-98456321</p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // Set student details (example dynamic data)
+    document.getElementById("studentName").innerText = "Pratheeka";
+    document.getElementById("studentEmail").innerText = "pratheeka@gmail.com";
+
+    function showSection(section) {
+        document.getElementById("profileSection").style.display = "none";
+        document.getElementById("recordsSection").style.display = "none";
+        document.getElementById("securitySection").style.display = "none";
+
+        if (section === "profile") {
+            document.getElementById("profileSection").style.display = "block";
+        } 
+        else if (section === "records") {
+            document.getElementById("recordsSection").style.display = "block";
+        } 
+        else if (section === "security") {
+            document.getElementById("securitySection").style.display = "block";
+        }
+    }
+
+    function logout() {
+        alert("Logged out successfully!");
+        window.location.href = "login.html";
+    }
+</script>
+
+</body>
+</html>

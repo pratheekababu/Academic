@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Academic Tamper Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="card">
+        <h2>Academic Data Tamper Detection</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <select id="loginRole">
+            <option value="student">Student</option>
+            <option value="admin">Administrator</option>
+            <option value="faculty">Faculty</option>
+        </select>
+
+        <button onclick="loginUser()">Login</button>
+
+        <p>Don't have an account? 
+            <a href="register.html">Register</a>
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
